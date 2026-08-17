@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechPulse</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+
+    <!-- MENU -->
+
+    <img src="logo.png" alt="Logo TechPulse" class="logo">
+    
+    <nav class="menu">
+
+        <a href="#home" class="menu-link">
+            <ion-icon name="home-outline"></ion-icon>
+        </a>
+
+        <a href="#oportunidades" class="menu-link">
+            <ion-icon name="flash"></ion-icon>
+        </a>
+
+        <a href="#quem-somos" class="menu-link">
+            <ion-icon name="code-working"></ion-icon>
+        </a>
+
+        <a href="#palestrantes" class="menu-link">
+            <ion-icon name="bulb-outline"></ion-icon>
+        </a>
+
+        <a href="#inscricao" class="menu-link">
+            <ion-icon name="person-add-outline"></ion-icon>
+        </a>
+
+    </nav>
+
+
+    <main class="container">
+
+        <!-- HOME -->
+        <div class="home" id="home">
+
+            <h1>Conectando o Futuro da Tecnologia</h1>
+
+            <p>
+                <font size="5">
+                    <strong>Bem-vindo a TechPulse!</strong>
+                    Aqui você encontra os melhores eventos de tecnologia,
+                    inovação e networking.
+                </font>
+            </p>
+
+        </div>
+
+
+        <!-- OPORTUNIDADES -->
+        <div class="oportunidades" id="oportunidades">
+
+            <h2>
+                <strong>Oportunidades Imperdíveis</strong>
+            </h2>
+
+            <p>
+                <font size="5">
+                    Não perca os encontros mais comentados da temporada.
+                    Reuniões exclusivas com especialistas renomados,
+                    tendências globais de mercado e muita troca de conhecimento
+                    para acelerar a sua carreira e os seus negócios.
+                    Fique de olho nos eventos com vagas limitadas!
+                </font>
+            </p>
+
+        </div>
+
+
+        <!-- QUEM SOMOS -->
+        <div class="quem-somos" id="quem-somos">
+
+            <h2>
+                <strong>Impulsionando a Inovação</strong>
+            </h2>
+
+            <p>
+                <font size="5">
+                    <strong>TechPulse Eventos</strong> é uma plataforma que
+                    nasceu com a missão de aproximar mentes criativas,
+                    desenvolvedores, empreendedores e líderes de mercado.
+                    Acreditamos que a inovação acontece quando pessoas
+                    apaixonadas por tecnologia se conectam.
+                    Promovemos ambientes dinâmicos para troca de ideias,
+                    parcerias estratégicas e aprendizado prático.
+                </font>
+            </p>
+
+        </div>
+
+
+        <!-- PALESTRANTES -->
+        <div class="palestrantes" id="palestrantes">
+
+            <h2>
+                <strong>Palestrantes de Renome</strong>
+            </h2>
+
+            <div class="palestrantes-container">
+
+                <!-- PALESTRANTE 1 -->
+                <div class="palestrante">
+
+                    <img src="p1.png" alt="Ana Martins" class="palestrantes-img">
+
+                    <h3>Ana Martins</h3>
+
+                    <p>Especialista em Inovação</p>
+
+                    <span>
+                        "A tecnologia transforma ideias em possibilidades."
+                    </span>
+
+                </div>
+
+
+                <!-- PALESTRANTE 2 -->
+                <div class="palestrante">
+
+                    <img src="p2.png" alt="Lucas Almeida" class="palestrantes-img">
+
+                    <h3>Lucas Almeida</h3>
+
+                    <p>Especialista em Tecnologia</p>
+
+                    <span>
+                        "O futuro começa com novas conexões."
+                    </span>
+
+                </div>
+
+
+                <!-- PALESTRANTE 3 -->
+                <div class="palestrante">
+
+                    <img src="p3.jpg" alt="Carla Souza" class="palestrantes-img">
+
+                    <h3>Carla Souza</h3>
+
+                    <p>Especialista em Desenvolvimento</p>
+
+                    <span>
+                        "Inovar é transformar desafios em oportunidades."
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- INSCRIÇÃO -->
+        <div class="inscricao" id="inscricao">
+
+            <h2>
+                <strong>Inscreva-se</strong>
+            </h2>
+
+            <p>
+                <strong>
+                    Preencha o formulário abaixo para fazer sua inscrição:
+                </strong>
+            </p>
+
+
+            <form id="formInscricao">
+
+                <!-- NOME -->
+                <label for="nome">Nome:</label>
+
+                <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    required
+                >
+
+                <br>
+                <br>
+
+
+                <!-- EMAIL -->
+                <label for="email">Email:</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                >
+
+                <br>
+                <br>
+
+
+                <!-- BOTÃO -->
+                <button type="submit" id="btnInscrever">
+                    Inscrever-se
+                </button>
+
+            </form>
+
+        </div>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <p>
+            <strong>Contato:</strong>
+            suporte@techpulseventos.com.br
+        </p>
+
+        <p>
+            Siga-nos: @techpulse.eventos |
+            YouTube: TechPulse Eventos Oficial
+        </p>
+
+        <hr>
+
+        <p>
+            &copy; 2026 TechPulse Eventos.
+            Todos os direitos reservados. |
+            <a href="#termos">Termos de Uso</a>
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

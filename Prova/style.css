@@ -1,0 +1,341 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #020711;
+    color: white;
+}
+
+.container {
+    width: 75%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.home,
+.oportunidades,
+.quem-somos,
+.palestrantes,
+.inscricao {
+    min-height: 100vh;
+    padding: 100px 8%;
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    box-shadow: 0 20px 30px #0008;
+    transition: .3s;
+}
+
+/* Efeito flutuante e brilho ao passar o mouse */
+
+.home:hover,
+.oportunidades:hover,
+.quem-somos:hover,
+.palestrantes:hover,
+.inscricao:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px #1683ff33;
+    position: relative;
+    z-index: 1;
+}
+
+
+/* MENU */
+
+.menu {
+    position: fixed;
+    top: 50%;
+    left: 25px;
+    transform: translateY(-50%);
+    z-index: 10;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    padding: 12px 9px;
+    background: #071426dd;
+    border: 1px solid #1683ff55;
+    border-radius: 30px;
+    backdrop-filter: blur(10px);
+}
+
+
+/* LOGO */
+
+.logo {
+    position: fixed;
+
+    top: 20px;
+    left: 25px;
+
+    width: 100px;
+    height: 50px;
+
+    object-fit: contain;
+    image-rendering: auto;
+
+    z-index: 100;
+}
+
+
+/* LINKS DO MENU */
+
+.menu-link {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #91a3bd;
+    font-size: 22px;
+    border-radius: 50%;
+    transition: .3s;
+}
+
+.menu-link:hover {
+    color: white;
+    background: #1683ff;
+    box-shadow: 0 0 18px #1683ff;
+}
+
+
+/* HOME */
+
+.home {
+    background:
+        linear-gradient(90deg, #020711, #02071188),
+        url("prova/fundo-tecnologico.png") center/cover;
+
+    border-bottom: 1px solid #1683ff44;
+}
+
+.home h1 {
+    max-width: 750px;
+
+    font-size: clamp(45px, 7vw, 80px);
+    line-height: 1.05;
+
+    margin-bottom: 30px;
+
+    letter-spacing: -3px;
+}
+
+.home h1::first-line {
+    color: #1683ff;
+}
+
+.home p {
+    max-width: 650px;
+    color: #91a3bd;
+    font-size: 22px;
+}
+
+.home strong {
+    color: #55b5ff;
+}
+
+
+/* SEÇÕES */
+
+.oportunidades {
+    background: #040d1a;
+    border-bottom: 1px solid #55b5ff44;
+}
+
+.quem-somos {
+    background: #06172c;
+    border-bottom: 1px solid #1683ff44;
+}
+
+.oportunidades h2,
+.quem-somos h2,
+.palestrantes h2,
+.inscricao h2 {
+    font-size: clamp(35px, 5vw, 60px);
+    margin-bottom: 25px;
+}
+
+.oportunidades p,
+.quem-somos p {
+    color: #91a3bd;
+    font-size: 18px;
+}
+
+
+/* PALESTRANTES */
+
+.palestrantes {
+    background:
+        radial-gradient(circle, #1974dc22, transparent 45%),
+        #020711;
+
+    border-bottom: 1px solid #55b5ff44;
+}
+
+.palestrantes-container {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.palestrante {
+    width: 280px;
+    padding: 18px;
+    text-align: center;
+
+    background: #071426cc;
+    border: 1px solid #1683ff44;
+    border-radius: 18px;
+
+    box-shadow: 0 10px 30px #0008;
+    transition: .3s;
+}
+
+.palestrante:hover {
+    transform: translateY(-8px);
+    border-color: #1683ff;
+    box-shadow: 0 0 25px #1683ff33;
+}
+
+.palestrantes-img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    display: block;
+
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+.palestrante h3 {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.palestrante p {
+    color: #55b5ff;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.palestrante span {
+    color: #91a3bd;
+    font-size: 14px;
+    font-style: italic;
+}
+
+
+/* INSCRIÇÃO */
+
+.inscricao {
+    background: #06172c;
+    border-bottom: 1px solid #1683ff44;
+}
+
+.inscricao p {
+    color: #91a3bd;
+    margin-bottom: 20px;
+}
+
+.inscricao label {
+    color: #55b5ff;
+}
+
+.inscricao input[type="text"],
+.inscricao input[type="email"] {
+    width: 100%;
+    max-width: 500px;
+    padding: 14px;
+
+    background: #071426;
+    color: white;
+
+    border: 1px solid #1683ff55;
+    border-radius: 8px;
+}
+
+
+/* BOTÃO */
+
+.inscricao button {
+    width: 200px;
+    padding: 14px;
+
+    background: #1683ff;
+    color: white;
+
+    border: 0;
+    border-radius: 8px;
+
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+
+    transition: .3s;
+}
+
+.inscricao button:hover {
+    background: #55b5ff;
+    box-shadow: 0 0 20px #1683ff;
+}
+
+
+/* FOOTER */
+
+footer {
+    padding: 45px 10%;
+    text-align: center;
+
+    background: #01050c;
+    color: #91a3bd;
+}
+
+footer hr {
+    border: 0;
+    border-top: 1px solid #ffffff15;
+    margin: 20px 0;
+}
+
+footer a {
+    color: #1683ff;
+}
+
+
+/* CELULAR */
+
+@media (max-width: 700px) {
+
+    .menu {
+        top: auto;
+        bottom: 15px;
+        left: 50%;
+
+        transform: translateX(-50%);
+
+        flex-direction: row;
+    }
+
+    .logo {
+        margin-bottom: 0;
+        margin-right: 5px;
+    }
+
+    .home h1 {
+        font-size: 45px;
+    }
+
+    .palestrante {
+        width: 85%;
+        max-width: 300px;
+    }
+}
